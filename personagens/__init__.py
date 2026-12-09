@@ -1,1 +1,0 @@
-# Pacote de personagens vetoriais gerados em Python
